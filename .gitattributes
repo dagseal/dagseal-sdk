@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+# Godot Asset Library downloads only the addon folder
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
