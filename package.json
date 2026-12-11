@@ -9,7 +9,7 @@
     "./wallet": "./dagseal.js",
     "./package.json": "./package.json"
   },
-  "files": ["dagseal-cloud.js", "dagseal.js", "README.md", "LICENSE"],
+  "files": ["dagseal-cloud.js", "dagseal.js", "README.md", "LICENSE", "NOTICE"],
   "peerDependencies": { "ethers": "^6.0.0" },
   "peerDependenciesMeta": { "ethers": { "optional": true } },
   "engines": { "node": ">=18" },
@@ -18,5 +18,5 @@
   "bugs": { "email": "dagseal.doc@gmail.com" },
   "repository": { "type": "git", "url": "git+https://github.com/dagseal/dagseal-sdk.git" },
   "author": "DagSeal <dagseal.doc@gmail.com>",
-  "license": "MIT"
+  "license": "Apache-2.0"
 }

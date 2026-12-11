@@ -63,5 +63,6 @@ Copy `unity/DagSealClient.cs` into `Assets/`. See the guide at <https://dagseal.
 
 ## Licence
 
-SDK code: MIT (see `LICENSE`). The DagSeal service is subject to <https://dagseal.com/terms>.
+SDK code: Apache License 2.0 (see `LICENSE` and `NOTICE`). The licence does not give permission to use the
+DagSeal name or logo. The DagSeal service is subject to <https://dagseal.com/terms>.
 Contact: dagseal.doc@gmail.com

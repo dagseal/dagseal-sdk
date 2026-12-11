@@ -2,8 +2,10 @@
  * DagSeal SDK v1.0 — proof of authenticity for games and documents on BlockDAG.
  * Works in the browser and in Node.js 18+. Requires ethers v6.
  *
- * Proprietary software. Use is licensed only together with the official DagSeal
- * contract — see LICENSE-SDK.txt. Do not change OFFICIAL.contract.
+ * Apache License 2.0 (SDK code only; no rights to the DagSeal name or logo) —
+ * see https://dagseal.com/sdk/LICENSE-SDK.txt
+ * OFFICIAL.contract is the official DagSeal contract; records made with another
+ * contract are not DagSeal records.
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory(require("ethers"));
