@@ -1,6 +1,6 @@
 {
   "name": "dagseal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prove game results, scores and documents on the BlockDAG blockchain with DagSeal. Cloud client (no wallet) and wallet SDK.",
   "main": "dagseal-cloud.js",
   "exports": {
