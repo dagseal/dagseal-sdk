@@ -1,5 +1,6 @@
 name: Publish to npm
 # Runs only when the owner clicks "Run workflow" in the Actions tab.
+# No npm token is stored: npm trusts this workflow (Trusted Publisher: dagseal/dagseal-sdk, publish.yml).
 on:
   workflow_dispatch:
 permissions:
@@ -16,7 +17,7 @@ jobs:
           registry-url: https://registry.npmjs.org
       - name: Self-test (no network)
         run: node test/selftest.js
-      - name: Publish
-        run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Update npm (trusted publishing needs npm 11.5.1 or newer)
+        run: npm install -g npm@latest
+      - name: Publish (no token, uses npm trusted publishing)
+        run: npm publish --access public
