@@ -1,0 +1,22 @@
+{
+  "name": "dagseal",
+  "version": "1.0.0",
+  "description": "Prove game results, scores and documents on the BlockDAG blockchain with DagSeal. Cloud client (no wallet) and wallet SDK.",
+  "main": "dagseal-cloud.js",
+  "exports": {
+    ".": "./dagseal-cloud.js",
+    "./cloud": "./dagseal-cloud.js",
+    "./wallet": "./dagseal.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["dagseal-cloud.js", "dagseal.js", "README.md", "LICENSE"],
+  "peerDependencies": { "ethers": "^6.0.0" },
+  "peerDependenciesMeta": { "ethers": { "optional": true } },
+  "engines": { "node": ">=18" },
+  "keywords": ["dagseal", "blockdag", "blockchain", "proof", "verification", "game", "leaderboard", "anti-cheat", "timestamp", "notarization"],
+  "homepage": "https://dagseal.com/games.html",
+  "bugs": { "email": "dagseal.doc@gmail.com" },
+  "repository": { "type": "git", "url": "git+https://github.com/dagseal/dagseal-sdk.git" },
+  "author": "DagSeal <dagseal.doc@gmail.com>",
+  "license": "MIT"
+}
